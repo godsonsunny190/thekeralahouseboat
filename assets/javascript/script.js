@@ -1,14 +1,14 @@
 // Initialize Lenis
-window.lenis = new Lenis();
+const lenis = new Lenis();
 
-// Integrate Lenis with GSAP ScrollTrigger
-window.lenis.on('scroll', ScrollTrigger.update);
+function raf(time) {
+    lenis.raf(time);
+    requestAnimationFrame(raf);
+}
 
-gsap.ticker.add((time) => {
-    window.lenis.raf(time * 1000);
-});
+requestAnimationFrame(raf);
 
-gsap.ticker.lagSmoothing(0);
+
 
 //HERO BANNER SLIDER SCRIPT
 var swiper = new Swiper('.hero-slider', {
@@ -18,7 +18,7 @@ var swiper = new Swiper('.hero-slider', {
     fadeEffect: {
         crossFade: true
     },
-    speed:1000,
+    speed: 1000,
     autoplay: {
         delay: 2000,
         disableOnInteraction: false,
@@ -34,7 +34,7 @@ var swiper = new Swiper('.package-slider', {
     slidesPerView: 2.5,
     spaceBetween: 30,
     loop: true,
-    speed:1000,
+    speed: 1000,
     // autoplay: {
     //     delay: 2000,
     //     disableOnInteraction: false,
@@ -64,7 +64,7 @@ var swiper = new Swiper('.testimonial-slider', {
     slidesPerView: 3,
     spaceBetween: 30,
     loop: true,
-    speed:1000,
+    speed: 1000,
     autoplay: {
         delay: 2000,
         disableOnInteraction: false,
@@ -74,7 +74,7 @@ var swiper = new Swiper('.testimonial-slider', {
         clickable: true,
     },
 
-    navigation:{
+    navigation: {
         nextEl: ".testimonial-next",
         prevEl: ".testimonial-prev"
     },
@@ -82,15 +82,15 @@ var swiper = new Swiper('.testimonial-slider', {
     breakpoints: {
         320: {
             slidesPerView: 1.2,
-            spaceBetween:16,
+            spaceBetween: 16,
         },
         640: {
             slidesPerView: 2.2,
-            spaceBetween:16,
+            spaceBetween: 16,
         },
         768: {
             slidesPerView: 3,
-            spaceBetween:30,
+            spaceBetween: 30,
         },
     }
 });
@@ -100,7 +100,7 @@ var swiper = new Swiper('.gallery-slider', {
     slidesPerView: 5,
     spaceBetween: 16,
     loop: true,
-    speed:1000,
+    speed: 1000,
     autoplay: {
         delay: 2000,
         disableOnInteraction: false,
@@ -110,7 +110,7 @@ var swiper = new Swiper('.gallery-slider', {
         clickable: true,
     },
 
-    navigation:{
+    navigation: {
         nextEl: ".testimonial-next",
         prevEl: ".testimonial-prev"
     },
@@ -118,38 +118,156 @@ var swiper = new Swiper('.gallery-slider', {
     breakpoints: {
         320: {
             slidesPerView: 1.2,
-            spaceBetween:16,
+            spaceBetween: 16,
         },
         640: {
             slidesPerView: 2.2,
-            spaceBetween:16,
+            spaceBetween: 16,
         },
         768: {
             slidesPerView: 3,
-            spaceBetween:30,
+            spaceBetween: 30,
         },
 
         1024: {
             slidesPerView: 4,
-            spaceBetween:30,
+            spaceBetween: 30,
         },
 
         1200: {
             slidesPerView: 5,
-            spaceBetween:30,
+            spaceBetween: 30,
         },
     }
 });
 
- // Navbar Scroll Effect
-window.addEventListener('scroll', () => {
-    const nav = document.getElementById('main-nav');
-    if (window.scrollY > 100) {
-        nav.classList.add('bg-primary', 'shadow-lg', 'backdrop-blur-nav');
-    } else {
-        nav.classList.remove('bg-primary', 'shadow-lg', 'backdrop-blur-nav');
+//TESTIMONAIL SLIDER SCRIPT
+var swiper = new Swiper('.journys-slider', {
+    slidesPerView: 2,
+    spaceBetween: 16,
+    loop: true,
+    speed: 1000,
+
+    autoplay: {
+        delay: 2000,
+        disableOnInteraction: false,
+    },
+
+    navigation: {
+        nextEl: ".journys-next",
+        prevEl: ".journys-prev"
+    },
+
+    breakpoints: {
+        320: {
+            slidesPerView: 1.2,
+            spaceBetween: 16,
+        },
+        640: {
+            slidesPerView: 1.5,
+            spaceBetween: 16,
+        },
+        768: {
+            slidesPerView: 2,
+            spaceBetween: 16,
+        },
     }
 });
+
+
+gsap.registerPlugin(SplitText);
+
+const quotes = document.querySelectorAll(".split-text");
+
+function setupSplits() {
+    quotes.forEach((quote) => {
+        quote.split = new SplitText(quote, {
+            type: "chars,lines",
+            linesClass: "split-line"
+        });
+
+        // Set up the anim
+        quote.anim = gsap.from(quote.split.chars, {
+            scrollTrigger: {
+                trigger: quote,
+                start: "top 50%"
+            },
+            duration: 0.3,
+            ease: "circ",
+            yPercent: 50,
+            autoAlpha: 0,
+            stagger: 0.015
+        });
+    });
+}
+
+ScrollTrigger.addEventListener("refresh", setupSplits);
+setupSplits();
+
+function animateFrom(elem, direction) {
+    direction = direction || 1;
+    // Always animate purely along the Y-axis (vertical)
+    var x = 0;
+    var y = direction * 100;
+
+    elem.style.transform = "translate(" + x + "px, " + y + "px)";
+    elem.style.opacity = "0";
+
+    gsap.fromTo(
+        elem,
+        {
+            x: x,
+            y: y,
+            autoAlpha: 0
+        },
+        {
+            duration: 1.25,
+            x: 0,
+            y: 0,
+            autoAlpha: 1,
+            ease: "expo",
+            overwrite: "auto",
+        }
+    );
+}
+
+function hide(elem) {
+    gsap.set(elem, {
+        autoAlpha: 0
+    });
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.utils.toArray(".gs_reveal").forEach(function (elem) {
+        hide(elem);
+
+        ScrollTrigger.create({
+            trigger: elem,
+            onEnter: function () {
+                animateFrom(elem);
+            },
+            onEnterBack: function () {
+                animateFrom(elem, -1);
+            },
+            onLeave: function () {
+                hide(elem);
+            },
+        });
+    });
+});
+
+
+// Navbar Scroll Effect
+// window.addEventListener('scroll', () => {
+//     const nav = document.getElementById('main-nav');
+//     if (window.scrollY > 100) {
+//         nav.classList.add('bg-primary', 'shadow-lg', 'backdrop-blur-nav');
+//     } else {
+//         nav.classList.remove('bg-primary', 'shadow-lg', 'backdrop-blur-nav');
+//     }
+// });
 
 // FAQ Accordion Logic
 function toggleFaq(button) {

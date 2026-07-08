@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html class="scroll-smooth" lang="en">
+<html class="" lang="en">
 
 <head>
     <meta charset="utf-8" />
@@ -141,6 +141,10 @@
             -webkit-box-orient: vertical;
             overflow: hidden;
         }
+
+        .swiper-slide {
+            height: auto;
+        }
     </style>
 
 </head>
@@ -149,11 +153,11 @@
 
     <!-- HEADER SECTION STARTS HERE -->
     <header>
-        <nav class="fixed top-0 w-full z-50 flex items-center  px-margin-mobile md:px-gutter h-20 bg-transparent transition-all duration-500"
+        <nav class="w-full z-50 flex items-center backdrop-blur-nav px-margin-mobile md:px-gutter h-20 bg-transparent transition-all duration-500 absolute"
             id="main-nav">
             <div class="max-w-container-max mx-auto px-margin-mobile flex justify-between items-center w-full">
-                <div>
-                    <img src="./assets/images/logo/Boatcompany.png" alt="logo" class="w-[100px] object-cover">
+                <div class="text-headline-sm font-headline-sm text-secondary-fixed tracking-tight">
+                    Lake Park Cruise
                 </div>
                 <div class="hidden md:flex gap-8 items-center uppercase">
                     <a class="text-label-md font-label-md text-secondary-fixed border-b border-secondary-fixed hover:text-secondary-fixed-dim transition-colors duration-300"
@@ -207,7 +211,7 @@
         </div>
         <div class="relative z-10 text-center px-margin-mobile max-w-4xl mx-auto">
             <h1 class="text-display-lg-mobile md:text-display-lg font-display-lg text-white mb-6">
-                Create Indelible Memories With All
+                Create Indelible Memories With All Alleppey House Boats
             </h1>
             <p class="text-body-lg text-surface-container-low mb-12 max-w-2xl mx-auto">
                 With our seamless online House Boat Alleppey booking service system, you are just a few
@@ -247,7 +251,7 @@
                 <div class="rounded-xl overflow-hidden shadow-lg h-[400px] max-lg:hidden">
                     <img alt="Houseboat Exterior"
                         class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYJHpVOhLbIRVODGb7mMeSV_-3gdpr-HTMhi8pU2t-ePTWo1lA7nukdo_1gApL-kXE3w3X5a7M06t-FuwXHfrbveXXMf0rMk8rOsLIK_6BE6k5wr8Ml1O1kUU5ElB2JeTGRb5BP3QylH7Lgah9bFEam6Yt91gv0vTW6TqOUEDivzeDUcFJ-oW286AB4hArxOy5d1ci1OFO10Z-MMwshMfiaG_Eo1XpD98cQljnaFe9JSwEz3xqTmzhCA" />
+                        src="./assets/images/index/IMG_8044.jpeg" />
                 </div>
             </div>
         </div>
@@ -264,10 +268,11 @@
                     <span class="w-8 h-[1px] bg-secondary"></span>
                     ALAPPUZHA HOUSEBOATS
                 </span>
-                <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary leading-tight">
+                <h2
+                    class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary leading-tight split-text">
                     A Luxurious Voyage Through The Backwaters
                 </h2>
-                <p class="text-body-lg text-on-surface-variant leading-relaxed">
+                <p class="text-body-lg text-on-surface-variant leading-relaxed gs_reveal">
                     Are you planning your visit to Kerala for an indelible tour experience? With its premier
                     destination, unique charm, and
                     unmatchable serenity, Alleppey houseboats offer you a one-of-a-kind experience. Lake Park Cruise
@@ -286,14 +291,15 @@
                 <div class="grid grid-cols-2 gap-8 pt-6 border-t border-surface-variant">
                     <div class="space-y-2">
                         <span class="material-symbols-outlined text-secondary text-3xl">location_on</span>
-                        <h4 class="text-headline-sm font-headline-sm text-primary">Venice of East</h4>
-                        <p class="text-body-md text-on-surface-variant">Explore the historic charm of Alleppey's
+                        <h4 class="text-headline-sm font-headline-sm text-primary gs_reveal">Venice of East</h4>
+                        <p class="text-body-md text-on-surface-variant gs_reveal">Explore the historic charm of
+                            Alleppey's
                             waterways.</p>
                     </div>
                     <div class="space-y-2">
                         <span class="material-symbols-outlined text-secondary text-3xl">waves</span>
-                        <h4 class="text-headline-sm font-headline-sm text-primary">Mesmerizing Experience</h4>
-                        <p class="text-body-md text-on-surface-variant">Witness the surreal beauty of Kerala's
+                        <h4 class="text-headline-sm font-headline-sm text-primary gs_reveal">Mesmerizing Experience</h4>
+                        <p class="text-body-md text-on-surface-variant gs_reveal">Witness the surreal beauty of Kerala's
                             lush
                             landscapes.</p>
                     </div>
@@ -343,16 +349,18 @@
                     <span class="text-label-md font-label-md text-secondary tracking-widest uppercase">VENICE
                         OF
                         EAST</span>
-                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary">
+                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary split-text">
                         Uncover The
                         Exceptional Beauty Of Alleppey</h2>
                     <div class="space-y-4 text-body-lg text-on-surface-variant">
-                        <p>As Kerala is monikered as the “God’s Own Country”, tourists anticipate a divine experience in
+                        <p class="gs_reveal">As Kerala is monikered as the “God’s Own Country”, tourists anticipate a
+                            divine experience in
                             this beautiful land. A
                             getaway that allows us to free ourselves from the hustles of a hectic work schedule and
                             create unforgettable quality
                             time is worth every penny. This is what a boat house in Alappuzha offers you!</p>
-                        <p>Alappuzha is a timeless symbol of panoramic landscape and rich heritage. Although this place
+                        <p class="gs_reveal">Alappuzha is a timeless symbol of panoramic landscape and rich heritage.
+                            Although this place
                             is popular for house boats,
                             the tourist attractions of this district never converge to this mere reason. Alappuzha has a
                             lot more to explore.
@@ -376,8 +384,9 @@
                     <div class="flex flex-col gap-4">
                         <div class="bg-white py-10 px-6 rounded-xl shadow-lg text-center  max-sm:order-2">
                             <span class="material-symbols-outlined text-secondary text-4xl">check_circle</span>
-                            <h4 class="text-headline-sm font-headline-sm text-primary">Top Houseboat Package</h4>
-                            <p class="text-body-md text-on-surface-variant">Our top houseboat packages offer
+                            <h4 class="text-headline-sm font-headline-sm text-primary gs_reveal">Top Houseboat Package
+                            </h4>
+                            <p class="text-body-md text-on-surface-variant gs_reveal">Our top houseboat packages offer
                                 comfort,
                                 luxury, and unforgettable views.</p>
                         </div>
@@ -389,8 +398,8 @@
                             src="./assets/images/index/Boat-on-light.jpg" />
                         <div class="bg-white py-10 px-6 rounded-xl shadow-lg text-center">
                             <span class="material-symbols-outlined text-secondary text-4xl">verified_user</span>
-                            <h4 class="text-headline-sm font-headline-sm text-primary">Safety Guidelines</h4>
-                            <p class="text-body-md text-on-surface-variant">Operated under approved safety
+                            <h4 class="text-headline-sm font-headline-sm text-primary gs_reveal">Safety Guidelines</h4>
+                            <p class="text-body-md text-on-surface-variant gs_reveal">Operated under approved safety
                                 standards for
                                 a safe and enjoyable cruise.</p>
                         </div>
@@ -408,10 +417,10 @@
                 <span class="text-label-md font-label-md text-secondary tracking-widest uppercase">ALAPPUZHA
                     HOUSEBOAT
                     BOOKING</span>
-                <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary mt-4">
+                <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary mt-4 split-text">
                     Infinite
                     Options For Your Convenience</h2>
-                <p class="text-body-lg text-on-surface-variant mt-4 max-w-2xl mx-auto">Your houseboat
+                <p class="text-body-lg text-on-surface-variant mt-4 max-w-2xl mx-auto gs_reveal">Your houseboat
                     preferences vary
                     with Alleppey boat house price, number of guests, and the tourist preferred. We
                     acknowledge your
@@ -430,9 +439,11 @@
                                     01</div>
                             </div>
                             <div class="p-5 flex flex-col justify-center space-y-4">
-                                <h3 class="text-headline-sm font-headline-md text-primary">Luxury House Boat In Alleppey
+                                <h3 class="text-headline-sm font-headline-md text-primary gs_reveal">Luxury House Boat
+                                    In Alleppey
                                 </h3>
-                                <p class="text-body-lg text-on-surface-variant">Everything royal without Luxury Alleppey
+                                <p class="text-body-lg text-on-surface-variant gs_reveal">Everything royal without
+                                    Luxury Alleppey
                                     houseboats. If the Alleppey houseboat rates don’t bother you and you’re seeking
                                     something unique, this experience is unmissable.
                                 </p>
@@ -454,10 +465,12 @@
                                     02</div>
                             </div>
                             <div class="p-5 flex flex-col justify-center space-y-4">
-                                <h3 class="text-headline-sm font-headline-md text-primary">Deluxe Boat House In
+                                <h3 class="text-headline-sm font-headline-md text-primary gs_reveal">Deluxe Boat House
+                                    In
                                     Alleppey
                                 </h3>
-                                <p class="text-body-lg text-on-surface-variant">With all the essential amenities
+                                <p class="text-body-lg text-on-surface-variant gs_reveal">With all the essential
+                                    amenities
                                     With all the essential amenities included, deluxe boat house are a perfect
                                     budget-friendly choice to have a cruising
                                     experience over the emerald backwaters of Alappuzha. Our Alleppey houseboat rates
@@ -482,9 +495,11 @@
                                     03</div>
                             </div>
                             <div class="p-5 flex flex-col justify-center space-y-4">
-                                <h3 class="text-headline-sm font-headline-md text-primary">Premium Boat House In
+                                <h3 class="text-headline-sm font-headline-md text-primary gs_reveal">Premium Boat House
+                                    In
                                     Alleppey</h3>
-                                <p class="text-body-lg text-on-surface-variant">If a grandeur vacation with your dear
+                                <p class="text-body-lg text-on-surface-variant gs_reveal">If a grandeur vacation with
+                                    your dear
                                     ones in the tranquillity of Alleppey backwaters is your preference, the premium
                                     Boat House in Alleppey are a perfect option. Our Alleppey premium houseboats
                                     proclaim luxury in every inch of our
@@ -499,7 +514,6 @@
                     </div>
                 </div>
             </div>
-        </div>
         </div>
     </section>
 
@@ -516,7 +530,8 @@
                     <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary">Experience
                         Exclusive
                         Retreats In Alappuzha</h2>
-                    <p class="text-body-lg text-on-surface">While cruising through the House Boat in Alleppey, the
+                    <p class="text-body-lg text-on-surface gs_reveal">While cruising through the House Boat in Alleppey,
+                        the
                         breathtaking beauty of Alappuzha backwaters is not all that you
                         can experience. Rich in culture and heritage, this beautiful land offers much more than mere
                         sightseeing. Lake Park
@@ -537,15 +552,97 @@
         </div>
     </section>
 
+    <section class="md:py-section-padding-md py-section-padding-sm lg:py-section-padding-lg bg-surface">
+        <div class="max-w-container-max mx-auto px-margin-mobile">
+
+            <div class="text-center mb-12">
+                <div class="flex justify-center mb-6">
+                    <div class="text-label-md font-label-md text-secondary tracking-widest uppercase">
+                        ALAPPUZHA HOUSEBOAT BOOKING
+                    </div>
+                </div>
+                <h2 class="text-display-lg-mobile md:text-headline-lg font-display-lg text-primary mb-8 split-text">
+                    Effortless Booking and Budget-friendly Rates
+
+                </h2>
+                <div class="space-y-6 max-w-4xl mx-auto text-body-md text-on-surface-variant leading-relaxed">
+                    <p class="gs_reveal">Everyone has the right to embrace the beauty of nature. What restricts you from
+                        exploring the Alleppey backwaters? Is
+                        that the budget? Considering the wide range of inquiries, Lake Park Cruise offers a myriad of
+                        houseboats with varying
+                        standards of amenities (deluxe to Luxury) and number of bedrooms (1 bedroom to 10 bedrooms).</p>
+                    <p class="gs_reveal">With our seamless online Alleppey boat house booking service system, you are
+                        just a few
+                        clicks away from booking your
+                        houseboats for a vacation. Although our prices vary a bit with seasons, we have already provided
+                        an elemental insight
+                        into the Alleppey boat house price on our website. To ensure transparent pricing, we promptly
+                        update our pricing charts.
+                        It offers you a clear-cut idea about our houseboat Alleppey rates.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 items-stretch">
+                <!-- Title Card -->
+                <div class="bg-primary p-10 rounded-xl flex flex-col justify-center items-start text-left shadow-lg">
+                    <div
+                        class="flex items-center gap-2 px-3 py-1 border border-white/30 rounded-DEFAULT text-white font-label-md uppercase tracking-widest text-xs mb-6">
+                        <span class="material-symbols-outlined text-sm">calendar_month</span>
+                        BEST MOMENTS
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-display-lg text-white leading-tight">Where Memories Are Made
+                    </h2>
+                </div>
+                <!-- Happy Tours -->
+                <div class="bg-surface-container-low rounded-xl overflow-hidden shadow-lg flex flex-col">
+                    <div class="flex-grow relative">
+                        <img src="./assets/images/index/Memories.webp" alt="Happy Tours"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-4 flex justify-center">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full text-label-md font-label-md">Happy
+                            Tours
+                        </div>
+                    </div>
+                </div>
+                <!-- Family Time -->
+                <div class="bg-surface-container-low rounded-xl overflow-hidden shadow-lg flex flex-col">
+                    <div class="flex-grow relative">
+                        <img src="./assets/images/index/IMG_4811.JPG.jpeg" alt="Family Time"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-4 flex justify-center">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full text-label-md font-label-md">Family
+                            Time
+                        </div>
+                    </div>
+                </div>
+                <!-- Party -->
+                <div class="bg-surface-container-low rounded-xl overflow-hidden shadow-lg flex flex-col">
+                    <div class="flex-grow relative">
+                        <img src="./assets/images/index/IMG_3765.JPG.jpeg" alt="Party"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-4 flex justify-center">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full text-label-md font-label-md">Party
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section
         class="md:py-section-padding-md py-section-padding-sm lg:py-section-padding-lg bg-surface-container-low overflow-hidden">
         <div class="max-w-container-max mx-auto px-margin-mobile">
-            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-6 gap-8">
                 <div class="max-w-2xl">
                     <span class="text-label-md font-label-md text-secondary">TESTIMONIALS</span>
-                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg mt-4">What Our
+                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg mt-4 split-text">What Our
                         Guests Say</h2>
-                    <p class="text-body-lg text-on-surface-variant mt-4">Read about the unforgettable experiences shared
+                    <p class="text-body-lg text-on-surface-variant mt-4 gs_reveal">Read about the unforgettable
+                        experiences shared
                         by
                         our global travelers who found peace in the backwaters.</p>
                 </div>
@@ -680,17 +777,18 @@
                     <span class="text-label-md font-label-md text-secondary tracking-widest uppercase">WHY
                         CHOOSE
                         US?</span>
-                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary">Why Choose
+                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary split-text">Why
+                        Choose
                         Lake Park Cruise?
                     </h2>
-                    <p class="text-body-lg text-on-surface">With all the essential amenities included, deluxe
+                    <p class="text-body-lg text-on-surface gs_reveal">With all the essential amenities included, deluxe
                         With all the essential amenities included, deluxe boat house are a perfect budget-friendly
                         choice to have a cruising
                         experience over the emerald backwaters of Alappuzha. Our Alleppey houseboat rates for one day
                         exhibit the true essence
                         of affordable premium.
                     </p>
-                    <ul class="space-y-4">
+                    <ul class="space-y-4 gs_reveal">
                         <li class="flex items-start gap-4">
                             <span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
                             <p class="text-body-md text-on-surface-variant"><span
@@ -746,7 +844,7 @@
         </div>
     </section>
 
-    <!-- Content Sections: Kerala & Alappuzha -->
+
     <section class="md:py-section-padding-md py-section-padding-sm lg:py-section-padding-lg bg-surface">
         <div class="max-w-container-max mx-auto px-margin-mobile">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-16 items-center mb-24">
@@ -755,10 +853,12 @@
                         src="./assets/images/index/boats-1.jpeg" />
                 </div>
                 <div class="space-y-6">
-                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary">Kerala:
+                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary split-text">
+                        Kerala:
                         Serenity Beyond
                         Imagination</h2>
-                    <p class="text-body-lg text-on-surface-variant">Are you a Keralite or have you ever been to Kerala?
+                    <p class="text-body-lg text-on-surface-variant gs_reveal">Are you a Keralite or have you ever been
+                        to Kerala?
                         What springs to your mind when you introduce this magical land to
                         someone unfamiliar with it? Is it the picturesque topography, breathtaking vistas, timeless
                         heritage, an inclusive
@@ -773,11 +873,13 @@
                 </div>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-16 items-start">
-                <div class="space-y-6 md:order-1">
-                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary">Alappuzha: The
+                <div class="space-y-6 md:order-1 order-2">
+                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary split-text">
+                        Alappuzha: The
                         Purest Form of Tranquil
                         Magic</h2>
-                    <p class="text-body-lg text-on-surface-variant">Are you visiting Kerala anytime soon? No matter what
+                    <p class="text-body-lg text-on-surface-variant gs_reveal">Are you visiting Kerala anytime soon? No
+                        matter what
                         the season is, houseboats in Alleppey can assure a spectacular
                         perennial experience. Among the many exceptional attractions of Kerala, Alleppey boat houses
                         remain the most googled and
@@ -795,7 +897,8 @@
                                 class="material-symbols-outlined text-secondary transition-transform duration-300">add</span>
                         </button>
                         <div class="max-h-0 overflow-hidden transition-all duration-500">
-                            <p class="px-6 pb-6 text-body-md text-on-surface-variant">Cruising experience is globally
+                            <p class="px-6 pb-6 text-body-md text-on-surface-variant gs_reveal">Cruising experience is
+                                globally
                                 dominant. However, boat houses in Alleppey stand out from the crowd for the
                                 extraordinary experience they offer. Unlike the towering steel-built cruise liners,
                                 Kettuvallams are crafted with wooden
@@ -822,7 +925,8 @@
                                 class="material-symbols-outlined text-secondary transition-transform duration-300">add</span>
                         </button>
                         <div class="max-h-0 overflow-hidden transition-all duration-500">
-                            <p class="px-6 pb-6 text-body-md text-on-surface-variant">Kerala is always flooded with
+                            <p class="px-6 pb-6 text-body-md text-on-surface-variant gs_reveal">Kerala is always flooded
+                                with
                                 tourists from around the world. This state contributes a greater percentage to the
                                 National Tourism Index. The literacy, culture, and hospitality of the Keralites are
                                 top-notch. Lake Park Cruise does
@@ -846,243 +950,446 @@
         </div>
     </section>
 
-    <section class="overflow-hidden">
-        <div class="swipe-section">
-            <div class="panel red">
-                <div class="max-w-container-max mx-auto px-margin-mobile">
-                    <div class="max-w-container-max mx-auto bg-primary rounded-xl">
-                        <div class=" text-on-primary overflow-hidden flex flex-col md:flex-row rounded-xl">
-                            <!-- Text Content Side -->
-                            <div class="flex-1 p-10 flex flex-col justify-center bg-primary">
-                                <div class="mb-4">
-                                    <h2
-                                        class="text-headline-lg-mobile md:text-headline-md font-headline-lg text-on-primary mb-4">
-                                        Moonlit Night Escape</h2>
-                                    <p
-                                        class="text-body-md font-body-lg text-secondary-fixed-dim italic border-l-2 border-secondary-fixed/30 pl-6 py-1">
-                                        (Night Stay) (5:00 PM – 9:30 AM) — Sunset to Sunrise Backwater Experience
-                                    </p>
-                                </div>
-                                <article class="space-y-6 text-body-md text-on-primary-container leading-relaxed">
-                                    <p>
-                                        From dusk to dawn, when the backwater neighbourhood slowly slips into
-                                        silence,
-                                        let you begin
-                                        your memorable journey. Aboard our peaceful houseboat to witness the glowing
-                                        sunset giving way
-                                        to a serene sunrise, witness the magic from nature's lap.
-                                    </p>
-                                    <p>
-                                        While onboard, you can experience the evening sunset cruising, followed by a
-                                        docking past
-                                        sunset, where you can breathe in the silence of the starry night. In the
-                                        morning, before check
-                                        out, you can again have a cruise through the Kerala backwaters to have a
-                                        glance
-                                        at the village
-                                        life at Punnamada Lake.
-                                    </p>
-                                </article>
-                                <div class="mt-12 flex flex-wrap gap-8">
-                                    <div class="flex items-center gap-4">
-                                        <span class="material-symbols-outlined text-secondary-fixed text-4xl"
-                                            data-icon="bedtime">bedtime</span>
-                                        <div>
-                                            <span
-                                                class="block text-label-md font-label-md text-on-primary/60 uppercase">Ambiance</span>
-                                            <span class="text-body-md font-body-md text-on-primary">Starry Sky
-                                                Docking</span>
-                                        </div>
-                                    </div>
-                                    <div class="flex items-center gap-4">
-                                        <span class="material-symbols-outlined text-secondary-fixed text-4xl"
-                                            data-icon="water_lux">water_lux</span>
-                                        <div>
-                                            <span
-                                                class="block text-label-md font-label-md text-on-primary/60 uppercase">Route</span>
-                                            <span class="text-body-md font-body-md text-on-primary">Punnamada
-                                                Lake</span>
-                                        </div>
-                                    </div>
+    <section>
+        <div class="max-w-container-max mx-auto px-margin-mobile">
+
+            <div class="flex flex-col md:flex-row justify-between items-end mb-6 gap-8">
+                <div class="max-w-2xl">
+                    <span class="text-label-md font-label-md text-secondary uppercase">Our Signature Journeys</span>
+                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg mt-4 split-text">Our
+                        Signature Journeys</h2>
+                    <p class="text-body-lg text-on-surface-variant mt-4 gs_reveal">Browse our collection of signature
+                        Kerala houseboat experiences, crafted to showcase the best of Alleppey's backwaters.</p>
+                </div>
+                <div class="flex gap-4">
+                    <button
+                        class="journys-prev w-12 h-12 rounded-full border border-outline flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+                        <span class="material-symbols-outlined">chevron_left</span>
+                    </button>
+                    <button
+                        class="journys-next w-12 h-12 rounded-full border border-outline flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+                        <span class="material-symbols-outlined">chevron_right</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="swiper journys-slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide bg-primary rounded-3xl">
+                        <div class="relative h-full">
+                            <div
+                                class="card active block h-full translate-y-0 opacity-100 transition-all duration-700 ease-out  border border-white/10 bg-gradient-to-br  p-8 md:p-12 shadow-2xl">
+                                <span
+                                    class="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#dfb76c] mb-6">
+                                    Night Stay
+                                </span>
+
+                                <h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-white mb-3">
+                                    Moonlit Night Escape
+                                </h2>
+
+                                <div
+                                    class="flex  items-center gap-3 text-sm font-medium tracking-wide text-[#dfb76c] mb-6">
+                                    <span>5:00 PM – 9:30 AM</span>
+                                    <span class="text-white/20 hidden sm:inline">|</span>
+                                    <span class="w-full sm:w-auto text-white/80 sm:text-[#dfb76c]">Sunset to
+                                        Sunrise
+                                        Backwater Experience</span>
                                 </div>
 
+                                <p class="font-sans text-base leading-relaxed font-light text-slate-300 mb-8">
+                                    From dusk to dawn, when the backwater neighbourhood slowly slips into
+                                    silence,
+                                    let you
+                                    begin your memorable journey. Aboard our peaceful houseboat to witness the
+                                    glowing
+                                    sunset giving way to a serene sunrise, witness the magic from nature’s lap.
+                                    While
+                                    onboard, you can experience the evening sunset cruising, followed by a
+                                    docking
+                                    past
+                                    sunset, where you can breathe in the silence of the starry night. In the
+                                    morning, before
+                                    check out, you can again have a cruise through the Kerala backwaters to have
+                                    a
+                                    glance at
+                                    the village life at Punnamada Lake.
+                                </p>
+
+                                <a href="#"
+                                    class="bg-secondary-fixed text-on-secondary-fixed px-6 py-3 text-label-md font-label-md rounded-DEFAULT hover:bg-secondary-fixed-dim active:scale-95 transition-all duration-300">
+                                    Explore Journey
+                                </a>
                             </div>
-                            <!-- Visual Side -->
-                            <div class="md:w-5/12 lg:w-1/2 relative min-h-[400px] md:min-h-full">
-                                <div class="absolute inset-0 bg-cover bg-center"
-                                    data-alt="A close-up, high-detail photograph of a luxury houseboat deck at night. A small candlelit table is set for two with fine crystal and white linens. In the background, the dark, calm waters of the lake reflect the twinkling stars and a bright full moon. The lighting is intimate, moody, and warm, emphasizing the premium and tranquil luxury of the experience."
-                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBTOsuF33J3KMBinp0v24k4xx5DB1-ThVDSxfOFlOzMRQ36vF5gnPDUPh4ZubwmZHzSrDSQyrG_-7FibGdQ5TUpAvRH10lhMvoLqEQ242cxO-gKKSgX7UVMw196OCIm067hrkzyIls82iQkRYo3OYwKYJeUS4t-la6ZpZjlGipiYmgYdeJ72B6FLu4VV72sWnNle59oTR1A0POHvYmjsvOTtThI70DFStvFSVNeI6-heBkYGmnMmxkfpw')">
-                                </div>
-                                <!-- Subtle Tonal Layering Overlay -->
-                                <div class="absolute inset-0 bg-primary/20 mix-blend-overlay"></div>
-                                <!-- Floating Glass Action Badge -->
+
+
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide bg-primary rounded-3xl">
+                        <div class="relative h-full">
+                            <div
+                                class="card active block h-full translate-y-0 opacity-100 transition-all duration-700 ease-out  border border-white/10 bg-gradient-to-br  p-8 md:p-12 shadow-2xl">
+
+                                <span
+                                    class="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#dfb76c] mb-6">
+                                    Sunset Package
+                                </span>
+
+                                <h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-white mb-3">
+                                    The Enchanting Twilight
+                                </h2>
+
                                 <div
-                                    class="absolute bottom-8 right-8 backdrop-blur-md bg-white/10 border border-white/20 p-6 rounded-lg text-on-primary">
-                                    <div
-                                        class="text-label-md font-label-md text-secondary-fixed mb-1 uppercase tracking-tighter">
-                                        Availability</div>
-                                    <div class="text-headline-sm font-headline-sm">Limited Season</div>
+                                    class="flex  items-center gap-3 text-sm font-medium tracking-wide text-[#dfb76c] mb-6">
+                                    <span>4:00 PM – 7:00 PM</span>
+                                    <span class="text-white/20 hidden sm:inline">|</span>
+                                    <span class="w-full sm:w-auto text-white/80 sm:text-[#dfb76c]">
+                                        Sunset Backwater Cruise
+                                    </span>
                                 </div>
+
+                                <p class="font-sans text-base leading-relaxed font-light text-slate-300 mb-8">
+                                    Nothing fascinates a nature lover more than the chromatic appeal of the soft light
+                                    in the sky
+                                    as the sun gently sets below the horizon. Glide through the serene Kerala backwaters
+                                    aboard
+                                    our premium Alappuzha houseboat while the orange and golden hues create a
+                                    breathtaking
+                                    atmosphere of calmness, romance, and natural beauty. This relaxing evening cruise is
+                                    perfect
+                                    for couples, families, and friends seeking panoramic views, peaceful surroundings,
+                                    and light
+                                    refreshments for an unforgettable golden-hour experience.
+                                </p>
+
+                                <a href="#"
+                                    class="bg-secondary-fixed text-on-secondary-fixed px-6 py-3 text-label-md font-label-md rounded-DEFAULT hover:bg-secondary-fixed-dim active:scale-95 transition-all duration-300">
+                                    Explore Journey
+                                </a>
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-            <div class="panel red">
-                <div class="max-w-container-max mx-auto px-margin-mobile">
-                    <div class="max-w-container-max mx-auto bg-primary rounded-xl">
-                        <div class=" text-on-primary overflow-hidden flex flex-col md:flex-row rounded-xl">
-                            <!-- Text Content Side -->
-                            <div class="flex-1 p-10 flex flex-col justify-center bg-primary">
-                                <div class="mb-4">
-                                    <h2
-                                        class="text-headline-lg-mobile md:text-headline-md font-headline-lg text-on-primary mb-4">
-                                        Moonlit Night Escape</h2>
-                                    <p
-                                        class="text-body-md font-body-lg text-secondary-fixed-dim italic border-l-2 border-secondary-fixed/30 pl-6 py-1">
-                                        (Night Stay) (5:00 PM – 9:30 AM) — Sunset to Sunrise Backwater Experience
-                                    </p>
-                                </div>
-                                <article class="space-y-6 text-body-md text-on-primary-container leading-relaxed">
-                                    <p>
-                                        From dusk to dawn, when the backwater neighbourhood slowly slips into
-                                        silence,
-                                        let you begin
-                                        your memorable journey. Aboard our peaceful houseboat to witness the glowing
-                                        sunset giving way
-                                        to a serene sunrise, witness the magic from nature's lap.
-                                    </p>
-                                    <p>
-                                        While onboard, you can experience the evening sunset cruising, followed by a
-                                        docking past
-                                        sunset, where you can breathe in the silence of the starry night. In the
-                                        morning, before check
-                                        out, you can again have a cruise through the Kerala backwaters to have a
-                                        glance
-                                        at the village
-                                        life at Punnamada Lake.
-                                    </p>
-                                </article>
-                                <div class="mt-12 flex flex-wrap gap-8">
-                                    <div class="flex items-center gap-4">
-                                        <span class="material-symbols-outlined text-secondary-fixed text-4xl"
-                                            data-icon="bedtime">bedtime</span>
-                                        <div>
-                                            <span
-                                                class="block text-label-md font-label-md text-on-primary/60 uppercase">Ambiance</span>
-                                            <span class="text-body-md font-body-md text-on-primary">Starry Sky
-                                                Docking</span>
-                                        </div>
-                                    </div>
-                                    <div class="flex items-center gap-4">
-                                        <span class="material-symbols-outlined text-secondary-fixed text-4xl"
-                                            data-icon="water_lux">water_lux</span>
-                                        <div>
-                                            <span
-                                                class="block text-label-md font-label-md text-on-primary/60 uppercase">Route</span>
-                                            <span class="text-body-md font-body-md text-on-primary">Punnamada
-                                                Lake</span>
-                                        </div>
-                                    </div>
+
+                    <div class="swiper-slide bg-primary rounded-3xl">
+                        <div class="relative h-full">
+                            <div
+                                class="card active block h-full translate-y-0 opacity-100 transition-all duration-700 ease-out  border border-white/10 bg-gradient-to-br  p-8 md:p-12 shadow-2xl">
+
+                                <span
+                                    class="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#dfb76c] mb-6">
+                                    Sunrise Package
+                                </span>
+
+                                <h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-white mb-3">
+                                    The Dawn Delight
+                                </h2>
+
+                                <div
+                                    class="flex  items-center gap-3 text-sm font-medium tracking-wide text-[#dfb76c] mb-6">
+                                    <span>6:30 AM – 10:00 AM</span>
+                                    <span class="text-white/20 hidden sm:inline">|</span>
+                                    <span class="w-full sm:w-auto text-white/80 sm:text-[#dfb76c]">
+                                        Sunrise Backwater Cruise
+                                    </span>
                                 </div>
 
-                            </div>
-                            <!-- Visual Side -->
-                            <div class="md:w-5/12 lg:w-1/2 relative min-h-[400px] md:min-h-full">
-                                <div class="absolute inset-0 bg-cover bg-center"
-                                    data-alt="A close-up, high-detail photograph of a luxury houseboat deck at night. A small candlelit table is set for two with fine crystal and white linens. In the background, the dark, calm waters of the lake reflect the twinkling stars and a bright full moon. The lighting is intimate, moody, and warm, emphasizing the premium and tranquil luxury of the experience."
-                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBTOsuF33J3KMBinp0v24k4xx5DB1-ThVDSxfOFlOzMRQ36vF5gnPDUPh4ZubwmZHzSrDSQyrG_-7FibGdQ5TUpAvRH10lhMvoLqEQ242cxO-gKKSgX7UVMw196OCIm067hrkzyIls82iQkRYo3OYwKYJeUS4t-la6ZpZjlGipiYmgYdeJ72B6FLu4VV72sWnNle59oTR1A0POHvYmjsvOTtThI70DFStvFSVNeI6-heBkYGmnMmxkfpw')">
-                                </div>
-                                <!-- Subtle Tonal Layering Overlay -->
-                                <div class="absolute inset-0 bg-primary/20 mix-blend-overlay"></div>
-                                <!-- Floating Glass Action Badge -->
-                                <div
-                                    class="absolute bottom-8 right-8 backdrop-blur-md bg-white/10 border border-white/20 p-6 rounded-lg text-on-primary">
-                                    <div
-                                        class="text-label-md font-label-md text-secondary-fixed mb-1 uppercase tracking-tighter">
-                                        Availability</div>
-                                    <div class="text-headline-sm font-headline-sm">Limited Season</div>
-                                </div>
+                                <p class="font-sans text-base leading-relaxed font-light text-slate-300 mb-8">
+                                    A tranquil start sets the stage for a productive day. Experience the breathtaking
+                                    sunrise from
+                                    our luxury houseboats in Alappuzha as the sky transforms from deep blue to brilliant
+                                    crimson.
+                                    Cruise through the peaceful Kerala backwaters while the morning light shimmers
+                                    across the calm
+                                    waters, creating a refreshing and serene atmosphere. Complete your experience with a
+                                    delicious
+                                    traditional breakfast onboard, making it the perfect beginning to your day.
+                                </p>
+
+                                <a href="#"
+                                    class="bg-secondary-fixed text-on-secondary-fixed px-6 py-3 text-label-md font-label-md rounded-DEFAULT hover:bg-secondary-fixed-dim active:scale-95 transition-all duration-300">
+                                    Explore Journey
+                                </a>
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-            <div class="panel red">
-                <div class="max-w-container-max mx-auto px-margin-mobile">
-                    <div class="max-w-container-max mx-auto bg-primary rounded-xl">
-                        <div class=" text-on-primary overflow-hidden flex flex-col md:flex-row rounded-xl">
-                            <!-- Text Content Side -->
-                            <div class="flex-1 p-10 flex flex-col justify-center bg-primary">
-                                <div class="mb-4">
-                                    <h2
-                                        class="text-headline-lg-mobile md:text-headline-md font-headline-lg text-on-primary mb-4">
-                                        Moonlit Night Escape</h2>
-                                    <p
-                                        class="text-body-md font-body-lg text-secondary-fixed-dim italic border-l-2 border-secondary-fixed/30 pl-6 py-1">
-                                        (Night Stay) (5:00 PM – 9:30 AM) — Sunset to Sunrise Backwater Experience
-                                    </p>
-                                </div>
-                                <article class="space-y-6 text-body-md text-on-primary-container leading-relaxed">
-                                    <p>
-                                        From dusk to dawn, when the backwater neighbourhood slowly slips into
-                                        silence,
-                                        let you begin
-                                        your memorable journey. Aboard our peaceful houseboat to witness the glowing
-                                        sunset giving way
-                                        to a serene sunrise, witness the magic from nature's lap.
-                                    </p>
-                                    <p>
-                                        While onboard, you can experience the evening sunset cruising, followed by a
-                                        docking past
-                                        sunset, where you can breathe in the silence of the starry night. In the
-                                        morning, before check
-                                        out, you can again have a cruise through the Kerala backwaters to have a
-                                        glance
-                                        at the village
-                                        life at Punnamada Lake.
-                                    </p>
-                                </article>
-                                <div class="mt-12 flex flex-wrap gap-8">
-                                    <div class="flex items-center gap-4">
-                                        <span class="material-symbols-outlined text-secondary-fixed text-4xl"
-                                            data-icon="bedtime">bedtime</span>
-                                        <div>
-                                            <span
-                                                class="block text-label-md font-label-md text-on-primary/60 uppercase">Ambiance</span>
-                                            <span class="text-body-md font-body-md text-on-primary">Starry Sky
-                                                Docking</span>
-                                        </div>
-                                    </div>
-                                    <div class="flex items-center gap-4">
-                                        <span class="material-symbols-outlined text-secondary-fixed text-4xl"
-                                            data-icon="water_lux">water_lux</span>
-                                        <div>
-                                            <span
-                                                class="block text-label-md font-label-md text-on-primary/60 uppercase">Route</span>
-                                            <span class="text-body-md font-body-md text-on-primary">Punnamada
-                                                Lake</span>
-                                        </div>
-                                    </div>
+
+                    <div class="swiper-slide bg-primary rounded-3xl">
+                        <div class="relative h-full">
+                            <div
+                                class="card active block h-full translate-y-0 opacity-100 transition-all duration-700 ease-out  border border-white/10 bg-gradient-to-br  p-8 md:p-12 shadow-2xl">
+
+                                <span
+                                    class="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#dfb76c] mb-6">
+                                    Day Cruise
+                                </span>
+
+                                <h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-white mb-3">
+                                    Daytime Water Dreams
+                                </h2>
+
+                                <div
+                                    class="flex  items-center gap-3 text-sm font-medium tracking-wide text-[#dfb76c] mb-6">
+                                    <span>11:00 AM – 5:00 PM</span>
+                                    <span class="text-white/20 hidden sm:inline">|</span>
+                                    <span class="w-full sm:w-auto text-white/80 sm:text-[#dfb76c]">
+                                        6 Hours of Backwater Bliss
+                                    </span>
                                 </div>
 
+                                <p class="font-sans text-base leading-relaxed font-light text-slate-300 mb-8">
+                                    Experience the beauty of Alleppey's backwaters in broad daylight with our 6-hour
+                                    premium cruise.
+                                    Glide across the serene Vembanad Lake while discovering picturesque canals, swaying
+                                    coconut
+                                    groves, charming village homes, and the timeless beauty of Kerala's countryside.
+                                    Perfect for
+                                    family outings, get-togethers, corporate events, or a relaxing escape, this daytime
+                                    journey is
+                                    complemented by authentic Kerala cuisine served onboard. Leave behind the everyday
+                                    routine and
+                                    immerse yourself in the refreshing charm of Alappuzha's tranquil backwaters.
+                                </p>
+
+                                <a href="#"
+                                    class="bg-secondary-fixed text-on-secondary-fixed px-6 py-3 text-label-md font-label-md rounded-DEFAULT hover:bg-secondary-fixed-dim active:scale-95 transition-all duration-300">
+                                    Explore Journey
+                                </a>
                             </div>
-                            <!-- Visual Side -->
-                            <div class="md:w-5/12 lg:w-1/2 relative min-h-[400px] md:min-h-full">
-                                <div class="absolute inset-0 bg-cover bg-center"
-                                    data-alt="A close-up, high-detail photograph of a luxury houseboat deck at night. A small candlelit table is set for two with fine crystal and white linens. In the background, the dark, calm waters of the lake reflect the twinkling stars and a bright full moon. The lighting is intimate, moody, and warm, emphasizing the premium and tranquil luxury of the experience."
-                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBTOsuF33J3KMBinp0v24k4xx5DB1-ThVDSxfOFlOzMRQ36vF5gnPDUPh4ZubwmZHzSrDSQyrG_-7FibGdQ5TUpAvRH10lhMvoLqEQ242cxO-gKKSgX7UVMw196OCIm067hrkzyIls82iQkRYo3OYwKYJeUS4t-la6ZpZjlGipiYmgYdeJ72B6FLu4VV72sWnNle59oTR1A0POHvYmjsvOTtThI70DFStvFSVNeI6-heBkYGmnMmxkfpw')">
-                                </div>
-                                <!-- Subtle Tonal Layering Overlay -->
-                                <div class="absolute inset-0 bg-primary/20 mix-blend-overlay"></div>
-                                <!-- Floating Glass Action Badge -->
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide bg-primary rounded-3xl">
+                        <div class="relative h-full">
+                            <div
+                                class="card active block h-full translate-y-0 opacity-100 transition-all duration-700 ease-out  border border-white/10 bg-gradient-to-br  p-8 md:p-12 shadow-2xl">
+
+                                <span
+                                    class="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#dfb76c] mb-6">
+                                    Birthday Celebration
+                                </span>
+
+                                <h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-white mb-3">
+                                    Blissful Birthday Bash
+                                </h2>
+
                                 <div
-                                    class="absolute bottom-8 right-8 backdrop-blur-md bg-white/10 border border-white/20 p-6 rounded-lg text-on-primary">
-                                    <div
-                                        class="text-label-md font-label-md text-secondary-fixed mb-1 uppercase tracking-tighter">
-                                        Availability</div>
-                                    <div class="text-headline-sm font-headline-sm">Limited Season</div>
+                                    class="flex  items-center gap-3 text-sm font-medium tracking-wide text-[#dfb76c] mb-6">
+                                    <span>Daytime or Night Stay Cruise</span>
+                                    <span class="text-white/20 hidden sm:inline">|</span>
+                                    <span class="w-full sm:w-auto text-white/80 sm:text-[#dfb76c]">
+                                        Luxury Birthday Experience
+                                    </span>
                                 </div>
+
+                                <p class="font-sans text-base leading-relaxed font-light text-slate-300 mb-8">
+                                    Celebrate your special day aboard our luxury houseboats in Alappuzha, where every
+                                    birthday
+                                    becomes a cherished memory. Surrounded by the peaceful rhythm of Kerala's
+                                    backwaters, enjoy
+                                    elegant birthday decorations, a delightful cake-cutting ceremony, and a beautifully
+                                    curated
+                                    celebration with your loved ones. Choose between a relaxing daytime cruise or an
+                                    unforgettable
+                                    overnight stay lasting 12 to 24 hours. As the houseboat glides through the emerald
+                                    waters,
+                                    every moment is filled with joy, laughter, and breathtaking scenery, creating a
+                                    birthday
+                                    experience you'll treasure forever.
+                                </p>
+
+                                <a href="#"
+                                    class="bg-secondary-fixed text-on-secondary-fixed px-6 py-3 text-label-md font-label-md rounded-DEFAULT hover:bg-secondary-fixed-dim active:scale-95 transition-all duration-300">
+                                    Explore Journey
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide bg-primary rounded-3xl">
+                        <div class="relative h-full">
+                            <div
+                                class="card active block h-full translate-y-0 opacity-100 transition-all duration-700 ease-out  border border-white/10 bg-gradient-to-br  p-8 md:p-12 shadow-2xl">
+
+                                <span
+                                    class="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#dfb76c] mb-6">
+                                    Wedding Anniversary
+                                </span>
+
+                                <h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-white mb-3">
+                                    Romanticise Timeless Togetherness
+                                </h2>
+
+                                <div
+                                    class="flex  items-center gap-3 text-sm font-medium tracking-wide text-[#dfb76c] mb-6">
+                                    <span>Wedding Anniversary Houseboat Package</span>
+                                    <span class="text-white/20 hidden sm:inline">|</span>
+                                    <span class="w-full sm:w-auto text-white/80 sm:text-[#dfb76c]">
+                                        Private Romantic Backwater Experience
+                                    </span>
+                                </div>
+
+                                <p class="font-sans text-base leading-relaxed font-light text-slate-300 mb-8">
+                                    Celebrate your wedding anniversary amidst the tranquil beauty of Alleppey's
+                                    backwaters, where
+                                    every moment reflects the journey of your love. Cruise aboard a private luxury
+                                    houseboat
+                                    surrounded by lush greenery, peaceful waters, and a romantic ambiance designed to
+                                    make your day
+                                    unforgettable. Whether you choose a scenic daytime cruise, a magical evening with a
+                                    candlelight
+                                    dinner, or an intimate overnight stay under the stars, every experience is
+                                    thoughtfully crafted
+                                    to honor your togetherness. Relive cherished memories, share heartfelt
+                                    conversations, and create
+                                    new ones in the timeless charm of Kerala's backwaters.
+                                </p>
+
+                                <a href="#"
+                                    class="bg-secondary-fixed text-on-secondary-fixed px-6 py-3 text-label-md font-label-md rounded-DEFAULT hover:bg-secondary-fixed-dim active:scale-95 transition-all duration-300">
+                                    Explore Journey
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide bg-primary rounded-3xl">
+                        <div class="relative h-full">
+                            <div
+                                class="card active block h-full translate-y-0 opacity-100 transition-all duration-700 ease-out  border border-white/10 bg-gradient-to-br  p-8 md:p-12 shadow-2xl">
+
+                                <span
+                                    class="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#dfb76c] mb-6">
+                                    Bachelor Party
+                                </span>
+
+                                <h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-white mb-3">
+                                    Final Fling Afloat
+                                </h2>
+
+                                <div
+                                    class="flex  items-center gap-3 text-sm font-medium tracking-wide text-[#dfb76c] mb-6">
+                                    <span>Evening Party Cruise / Night Stay Party Cruise</span>
+                                    <span class="text-white/20 hidden sm:inline">|</span>
+                                    <span class="w-full sm:w-auto text-white/80 sm:text-[#dfb76c]">
+                                        Private Celebration on the Backwaters
+                                    </span>
+                                </div>
+
+                                <p class="font-sans text-base leading-relaxed font-light text-slate-300 mb-8">
+                                    Celebrate the final chapter of bachelor life with an unforgettable party aboard our
+                                    private
+                                    luxury houseboat in Alleppey. Gather your friends for an evening filled with music,
+                                    laughter,
+                                    dancing, and breathtaking backwater views, all in the privacy of your own floating
+                                    venue.
+                                    Whether you choose an energetic evening cruise or an exciting overnight party,
+                                    you'll have the
+                                    freedom to celebrate your way. Looking to add a DJ, customized décor, or
+                                    refreshments? Simply
+                                    let us know, and we'll create a bachelor party experience tailored to your style for
+                                    memories
+                                    that last a lifetime.
+                                </p>
+
+                                <a href="#"
+                                    class="bg-secondary-fixed text-on-secondary-fixed px-6 py-3 text-label-md font-label-md rounded-DEFAULT hover:bg-secondary-fixed-dim active:scale-95 transition-all duration-300">
+                                    Explore Journey
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide bg-primary rounded-3xl">
+                        <div class="relative h-full">
+                            <div
+                                class="card active block h-full translate-y-0 opacity-100 transition-all duration-700 ease-out  border border-white/10 bg-gradient-to-br  p-8 md:p-12 shadow-2xl">
+
+                                <span
+                                    class="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#dfb76c] mb-6">
+                                    Cultural Experience
+                                </span>
+
+                                <h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-white mb-3">
+                                    Live Cultural Magic
+                                </h2>
+
+                                <div
+                                    class="flex  items-center gap-3 text-sm font-medium tracking-wide text-[#dfb76c] mb-6">
+                                    <span>Evening Cultural Cruise / Night Stay Cultural Cruise</span>
+                                    <span class="text-white/20 hidden sm:inline">|</span>
+                                    <span class="w-full sm:w-auto text-white/80 sm:text-[#dfb76c]">
+                                        Live Kathakali Performance
+                                    </span>
+                                </div>
+
+                                <p class="font-sans text-base leading-relaxed font-light text-slate-300 mb-8">
+                                    Discover the timeless charm of Kerala's rich cultural heritage with a live Kathakali
+                                    performance
+                                    aboard our luxury houseboat. As the evening unfolds under the warm glow of
+                                    traditional oil lamps,
+                                    talented artists bring ancient stories to life through expressive gestures, vibrant
+                                    costumes,
+                                    dramatic makeup, and captivating performances. Choose between a relaxing evening
+                                    cultural cruise
+                                    or an unforgettable overnight stay while gliding through the serene backwaters. More
+                                    than just
+                                    entertainment, this immersive experience offers a memorable journey into the heart
+                                    of Kerala's
+                                    mythology, spirituality, and artistic traditions.
+                                </p>
+
+                                <a href="#"
+                                    class="bg-secondary-fixed text-on-secondary-fixed px-6 py-3 text-label-md font-label-md rounded-DEFAULT hover:bg-secondary-fixed-dim active:scale-95 transition-all duration-300">
+                                    Explore Journey
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide bg-primary rounded-3xl">
+                        <div class="relative h-full">
+                            <div
+                                class="card active block h-full translate-y-0 opacity-100 transition-all duration-700 ease-out  border border-white/10 bg-gradient-to-br  p-8 md:p-12 shadow-2xl">
+
+                                <span
+                                    class="inline-block rounded-full border border-white/15 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#dfb76c] mb-6">
+                                    Premium Shikara Ride
+                                </span>
+
+                                <h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-white mb-3">
+                                    Redefining Affordable Luxury
+                                </h2>
+
+                                <div
+                                    class="flex  items-center gap-3 text-sm font-medium tracking-wide text-[#dfb76c] mb-6">
+                                    <span>Full-Time A/C • Free Wi-Fi</span>
+                                    <span class="text-white/20 hidden sm:inline">|</span>
+                                    <span class="w-full sm:w-auto text-white/80 sm:text-[#dfb76c]">
+                                        Private Backwater Experience
+                                    </span>
+                                </div>
+
+                                <p class="font-sans text-base leading-relaxed font-light text-slate-300 mb-8">
+                                    Experience the beauty of Kerala's backwaters in comfort with our premium private
+                                    Shikara ride.
+                                    Designed for travelers seeking an affordable yet luxurious experience, our modern
+                                    Shikaras
+                                    feature full-time air conditioning, complimentary Wi-Fi, comfortable seating, and
+                                    complete
+                                    safety measures for a relaxing journey. Glide through the tranquil canals of
+                                    Alleppey while
+                                    enjoying uninterrupted views of the scenic backwaters. Perfect for couples,
+                                    families, and small
+                                    groups, this package offers the charm of a private backwater cruise without the cost
+                                    of renting
+                                    a houseboat, making it the ideal choice for those with limited time or budget.
+                                </p>
+
+                                <a href="#"
+                                    class="bg-secondary-fixed text-on-secondary-fixed px-6 py-3 text-label-md font-label-md rounded-DEFAULT hover:bg-secondary-fixed-dim active:scale-95 transition-all duration-300">
+                                    Explore Journey
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -1096,37 +1403,56 @@
         <div class="max-w-container-max mx-auto px-margin-mobile">
             <div class="text-center mb-16">
                 <span class="text-label-md font-label-md text-secondary uppercase tracking-[0.2em]">GALLERY</span>
-                <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary">Checkout Our
+                <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary split-text">
+                    Checkout Our
                     Gallery</h2>
             </div>
             <div class="swiper gallery-slider">
                 <div class="swiper-wrapper">
-                    <div class="swiper-slide rounded-xl overflow-hidden">
-                        <img alt="Gallery 1"
-                            class="w-full h-48 object-cover rounded-xl shadow-md hover:scale-105 transition-transform cursor-pointer"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7r1m8Q0ewgvnL4F7h2ZD-rPrHnKe4xHc-Xj17fR6WzbooOWJ0-L9O3r-zgbgbwjONcI2FkIdmxH2yEkIZL8HmYr02_C_ZxD_jtZKmIlyuxpVrepBiJ2y1-G9JcK9Y4wW24vkrmsYBzfF0987SgkBNns0z5XNu_qk01-aRbuTCzbVX-g_oYtuaBxRf-Au8uLyw6edYa2gw5FjEPOXncqIG4h2J8rZUSytUQG33VobWKCgAuupqxO31cA" />
-                    </div>
+
                     <div class="swiper-slide rounded-xl overflow-hidden">
                         <img alt="Gallery 2"
                             class="w-full h-48 object-cover rounded-xl shadow-md hover:scale-105 transition-transform cursor-pointer"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhb15Dcl58BtwNZ9JBxM9dlqpoCveC7LWDxWy6BeJr9Kt0yGtbGAK_sLsgTfd4ecsxRiNO8qI1_T_ebnnraV8k5gLkrsKiibPexKPxpR9Y06DXZqSimC7bvnvMIBfAGCDAXbp8uU98_4IHYyFZLtsWIXWdm9zUzVk0oouwlXCtkX6r418GL8j6YdDsdcFA5h-zJXMcm2IDbwFN7qaZbuQHyKJLwY5sf3DLHfNBMJWc_bqGafAEC2jKag" />
+                            src="./assets/images/index/IMG_4811.JPG.jpeg" />
                     </div>
                     <div class="swiper-slide rounded-xl overflow-hidden">
                         <img alt="Gallery 3"
                             class="w-full h-48 object-cover rounded-xl shadow-md hover:scale-105 transition-transform cursor-pointer"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYJHpVOhLbIRVODGb7mMeSV_-3gdpr-HTMhi8pU2t-ePTWo1lA7nukdo_1gApL-kXE3w3X5a7M06t-FuwXHfrbveXXMf0rMk8rOsLIK_6BE6k5wr8Ml1O1kUU5ElB2JeTGRb5BP3QylH7Lgah9bFEam6Yt91gv0vTW6TqOUEDivzeDUcFJ-oW286AB4hArxOy5d1ci1OFO10Z-MMwshMfiaG_Eo1XpD98cQljnaFe9JSwEz3xqTmzhCA" />
+                            src="./assets/images/index/62e6c76f-453c-4fc8-bc5b-15821a8a71eb.jpeg" />
                     </div>
 
                     <div class="swiper-slide rounded-xl overflow-hidden">
                         <img alt="Gallery 4"
                             class="w-full h-48 object-cover rounded-xl shadow-md hover:scale-105 transition-transform cursor-pointer"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCbaLpHyuxsSQe3dTrQUOleCEt-O5BpowmbJ_uRqJ95iSVU3VQlT9Z25dIow5sZslOKkjINXAboSEg-RAVautGH774C2ig4sinyGHH982cSETpEkfmpCqV1pt-eBMa9yZRQoU5ZXcUFuMIyx0bjjTZbmQ0wdMH4o8JYudp6ZSKQybsWEib-SUBF5iQC4fyb9gysh3LbD2iDecG9rA0lRxGBfOTqRx4C3YDPWJH_iM30_o2FvyZdLyRAQ" />
+                            src="./assets/images/index/829e38ea-aaee-4782-a7da-280b8fd2ec1b.jpeg" />
                     </div>
 
                     <div class="swiper-slide rounded-xl overflow-hidden">
                         <img alt="Gallery 5"
                             class="w-full h-48 object-cover rounded-xl shadow-md hover:scale-105 transition-transform cursor-pointer"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKl4wPaKRT3X7uYfuhy-pw1eaBs-4U15sDsFfhOWCTbcLK2p6OM2Qahgk7MB-07aARYw526_MHsk1ebQ4XzQ0YHHBlV0hfoc2xnuO_cKFjMTGcATAUgxZbnaLidIa7X__gFicQey4p5PBR3NPp9G02rLPKoYJJNc4iv6hmfoMJAU8yzXyf79FRjGza6t4bztDuWhrakoL0OCyo5bPuSC1D0dNh8lYLYcWr8o3lNKQVxxKZbOn5zNQMBQ" />
+                            src="./assets/images/index/fe2aa65c-b0ca-4262-82a9-40f13c267cd7.jpeg" />
+                    </div>
+
+                    <div class="swiper-slide rounded-xl overflow-hidden">
+                        <img alt="Gallery 5"
+                            class="w-full h-48 object-cover rounded-xl shadow-md hover:scale-105 transition-transform cursor-pointer"
+                            src="./assets/images/index/SaveClip.App_475155270_18479504317065336_5089081164433256710_n.jpeg" />
+                    </div>
+                    <div class="swiper-slide rounded-xl overflow-hidden">
+                        <img alt="Gallery 5"
+                            class="w-full h-48 object-cover rounded-xl shadow-md hover:scale-105 transition-transform cursor-pointer"
+                            src="./assets/images/index/SaveClip.App_629645786_18451339291100405_279769027893930781_n.jpeg" />
+                    </div>
+                    <div class="swiper-slide rounded-xl overflow-hidden">
+                        <img alt="Gallery 5"
+                            class="w-full h-48 object-cover rounded-xl shadow-md hover:scale-105 transition-transform cursor-pointer"
+                            src="./assets/images/index/SaveClip.App_622810268_18070261154407605_1030342910606094881_n.jpeg" />
+                    </div>
+
+                    <div class="swiper-slide rounded-xl overflow-hidden">
+                        <img alt="Gallery 5"
+                            class="w-full h-48 object-cover rounded-xl shadow-md hover:scale-105 transition-transform cursor-pointer"
+                            src="./assets/images/index/fe2aa65c-b0ca-4262-82a9-40f13c267cd7.jpeg" />
                     </div>
                 </div>
             </div>
@@ -1140,7 +1466,7 @@
             <div class="text-center mb-6 md:mb-16">
                 <span class="text-label-md font-label-md text-secondary uppercase tracking-[0.2em]">
                     FREQUENTLY ASKED QUESTIONS</span>
-                <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary mt-4">
+                <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary mt-4 split-text">
                     Learn About The Best Kerala Houseboats
                 </h2>
             </div>
@@ -1150,7 +1476,8 @@
                     <button
                         class="w-full py-4 flex justify-between items-center text-left hover:text-secondary transition-colors"
                         onclick="toggleFaq(this)">
-                        <span class="text-headline-sm font-headline-sm">Will online confirmation vouchers work during
+                        <span class="text-headline-sm font-headline-sm">Will online confirmation vouchers work
+                            during
                             check-in at the houseboat?</span>
                         <span class="material-symbols-outlined transition-transform">add</span>
                     </button>
@@ -1164,7 +1491,8 @@
                     <button
                         class="w-full py-4 flex justify-between items-center text-left hover:text-secondary transition-colors"
                         onclick="toggleFaq(this)">
-                        <span class="text-headline-sm font-headline-sm">Is the Alleppey houseboat package safe?</span>
+                        <span class="text-headline-sm font-headline-sm">Is the Alleppey houseboat package
+                            safe?</span>
                         <span class="material-symbols-outlined transition-transform">add</span>
                     </button>
                     <div class="max-h-0 overflow-hidden transition-all duration-500">
@@ -1177,7 +1505,8 @@
                     <button
                         class="w-full py-4 flex justify-between items-center text-left hover:text-secondary transition-colors"
                         onclick="toggleFaq(this)">
-                        <span class="text-headline-sm font-headline-sm">How many days are sufficient for the Alleppey
+                        <span class="text-headline-sm font-headline-sm">How many days are sufficient for the
+                            Alleppey
                             trip?</span>
                         <span class="material-symbols-outlined transition-transform">add</span>
                     </button>
@@ -1195,7 +1524,8 @@
                         <span class="material-symbols-outlined transition-transform">add</span>
                     </button>
                     <div class="max-h-0 overflow-hidden transition-all duration-500">
-                        <p class="pb-6 text-body-md text-on-surface-variant">Reputed agencies like Lake Park Cruise are
+                        <p class="pb-6 text-body-md text-on-surface-variant">Reputed agencies like Lake Park Cruise
+                            are
                             efficient in handling medical emergencies seamlessly. If someone falls ill on
                             the houseboat, our trained and experienced crew will provide first aid and transport the
                             person by boat to the nearest
@@ -1211,7 +1541,8 @@
                         <span class="material-symbols-outlined transition-transform">add</span>
                     </button>
                     <div class="max-h-0 overflow-hidden transition-all duration-500">
-                        <p class="pb-6 text-body-md text-on-surface-variant">Yes, pure vegetarian food is available on
+                        <p class="pb-6 text-body-md text-on-surface-variant">Yes, pure vegetarian food is available
+                            on
                             the houseboat. In case you are vegan, intolerant to gluten or lactose, or have
                             allergies to specific foods, do inform us during the booking.</p>
                     </div>
@@ -1225,7 +1556,8 @@
                         <span class="material-symbols-outlined transition-transform">add</span>
                     </button>
                     <div class="max-h-0 overflow-hidden transition-all duration-500">
-                        <p class="pb-6 text-body-md text-on-surface-variant">In every Alappuzha houseboat package, the
+                        <p class="pb-6 text-body-md text-on-surface-variant">In every Alappuzha houseboat package,
+                            the
                             boat rental, fuel costs, charges for all the meals as per the package, and
                             charges for services by crew members are included.
                         </p>
@@ -1259,7 +1591,8 @@
                     <div class="max-h-0 overflow-hidden transition-all duration-500">
                         <p class="pb-6 text-body-md text-on-surface-variant">The best time to book a houseboat in
                             Alappuzha is during the winter season. This is the peak season, from October to
-                            March, and an ideal time to book houseboat stays due to pleasant, cool, and dry weather with
+                            March, and an ideal time to book houseboat stays due to pleasant, cool, and dry weather
+                            with
                             very low humidity levels.
                         </p>
                     </div>
@@ -1269,11 +1602,13 @@
                     <button
                         class="w-full py-4 flex justify-between items-center text-left hover:text-secondary transition-colors"
                         onclick="toggleFaq(this)">
-                        <span class="text-headline-sm font-headline-sm">Are children and pets allowed onboard?</span>
+                        <span class="text-headline-sm font-headline-sm">Are children and pets allowed
+                            onboard?</span>
                         <span class="material-symbols-outlined transition-transform">add</span>
                     </button>
                     <div class="max-h-0 overflow-hidden transition-all duration-500">
-                        <p class="pb-6 text-body-md text-on-surface-variant">Some houseboats allow pets on board. Before
+                        <p class="pb-6 text-body-md text-on-surface-variant">Some houseboats allow pets on board.
+                            Before
                             booking, notify the houseboat company, read the pet policy, and check for
                             additional charges.
                         </p>
@@ -1289,7 +1624,8 @@
                         <span class="material-symbols-outlined transition-transform">add</span>
                     </button>
                     <div class="max-h-0 overflow-hidden transition-all duration-500">
-                        <p class="pb-6 text-body-md text-on-surface-variant">The houseboat tours organised by Lake Park
+                        <p class="pb-6 text-body-md text-on-surface-variant">The houseboat tours organised by Lake
+                            Park
                             Cruise generally start either from Kainary or Thottuvalthala. Both are close
                             to Alappuzha railway station and the KSRTC bus stand.
                         </p>
@@ -1306,7 +1642,8 @@
                     <div class="max-h-0 overflow-hidden transition-all duration-500">
                         <p class="pb-6 text-body-md text-on-surface-variant">Every houseboat company in Alleppey has
                             different terms and conditions for rescheduling or cancellation. Kindly go
-                            through the policies of Lake Park Cruise in case the trip is cancelled due to bad weather.
+                            through the policies of Lake Park Cruise in case the trip is cancelled due to bad
+                            weather.
                         </p>
                     </div>
                 </div>
@@ -1322,7 +1659,8 @@
                     <div class="max-h-0 overflow-hidden transition-all duration-500">
                         <p class="pb-6 text-body-md text-on-surface-variant">It is always advisable to bring light
                             clothes, mosquito repellent, sunscreen, a camera, and specific medicines on board.
-                            Though these are mostly fully paid in advance packages, it is also essential to carry some
+                            Though these are mostly fully paid in advance packages, it is also essential to carry
+                            some
                             extra cash for tips and
                             buying local stuff during village tours.
                         </p>
@@ -1333,15 +1671,13 @@
     </section>
 
 
-
-
     <!-- Footer -->
     <footer class="bg-primary text-on-primary">
         <div class="w-full pt-20 pb-8 px-margin-mobile max-w-container-max mx-auto">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-16">
                 <div class="md:col-span-2 space-y-8">
-                    <div class="text-headline-md font-headline-md text-secondary-fixed">
-                        <img src="./assets/images/logo/Boatcompany.png" alt="">
+                    <div class="text-headline-sm font-headline-sm text-secondary-fixed tracking-tight">
+                        Lake Park Cruise
                     </div>
                     <p class="text-body-md text-on-primary-container max-w-md leading-relaxed">
                         gliding through the emerald backwater in a Kettuvallam with traditional infrastructure and
@@ -1422,88 +1758,13 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/12.1.1/swiper-bundle.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Observer.min.js"></script>
     <script src="https://unpkg.com/lenis@1.3.25/dist/lenis.min.js"></script>
     <script src="./assets/javascript/script.js"></script>
 
-    <script>
-        gsap.registerPlugin(ScrollTrigger);
 
-        let allowScroll = true;
-        let scrollTimeout = gsap.delayedCall(1, () => allowScroll = true).pause();
-        let currentIndex = 0;
-        let swipePanels = gsap.utils.toArray(".swipe-section .panel");
-        const isTouch = ScrollTrigger.isTouch;
 
-        if (isTouch === 1) {
-            ScrollTrigger.normalizeScroll(true);
-        }
 
-        gsap.set(swipePanels, { zIndex: i => swipePanels.length - i });
-
-        let intentObserver = ScrollTrigger.observe({
-            type: "wheel,touch",
-            onUp: () => allowScroll && gotoPanel(currentIndex - 1, false),
-            onDown: () => allowScroll && gotoPanel(currentIndex + 1, true),
-            tolerance: 10,
-            scrollSpeed: isTouch === 1 ? 1 : -1,
-            preventDefault: true,
-            onEnable(self) {
-                allowScroll = false;
-                scrollTimeout.restart(true);
-                if (window.lenis) window.lenis.stop();
-            },
-            onDisable: self => {
-                if (window.lenis) window.lenis.start();
-            }
-        });
-        intentObserver.disable();
-
-        function gotoPanel(index, isScrollingDown) {
-            if ((index === swipePanels.length && isScrollingDown) || (index === -1 && !isScrollingDown)) {
-                intentObserver.disable();
-                return;
-            }
-            allowScroll = false;
-            scrollTimeout.restart(true);
-
-            let target = isScrollingDown ? swipePanels[currentIndex] : swipePanels[index];
-            gsap.to(target, {
-                yPercent: isScrollingDown ? -100 : 0,
-                duration: 0.75
-            });
-
-            currentIndex = index;
-        }
-
-        ScrollTrigger.create({
-            trigger: ".swipe-section",
-            pin: true,
-            start: "top top",
-            end: "+=200",
-            onEnter: (self) => {
-                if (intentObserver.isEnabled) { return }
-                self.scroll(self.start + 1);
-                intentObserver.enable();
-            },
-            onEnterBack: (self) => {
-                if (intentObserver.isEnabled) { return }
-                self.scroll(self.end - 1);
-                intentObserver.enable();
-            }
-        });
-
-        let horizontalSections = gsap.utils.toArray(".horizontal .panel");
-        gsap.to(horizontalSections, {
-            xPercent: -100 * (horizontalSections.length - 1),
-            ease: "none",
-            scrollTrigger: {
-                trigger: '.horizontal',
-                pin: true,
-                scrub: 1,
-                end: "+=3500"
-            }
-        });
-    </script>
 
 </body>
 
